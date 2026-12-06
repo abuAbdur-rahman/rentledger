@@ -1,3 +1,6 @@
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
+overrides:
+  "hono@4": "4.13.23"
+  "dompurify@3": "3.5.1"
