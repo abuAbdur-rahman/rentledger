@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "db:gen": "pnpx supabase gen types typescript --project-id ysmnshzplntozwdjsftn > src/types/database.types.ts"
@@ -43,7 +43,7 @@
   },
   "pnpm": {
     "overrides": {
-      "dompurify": "^3.4.17",
+      "dompurify": "^3.5.1",
       "postcss-selector-parser": "^7.1.6",
       "source-map-js": "^1.2.2",
       "proxy-addr": "^2.0.8",
