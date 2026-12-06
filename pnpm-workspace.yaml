@@ -2,5 +2,13 @@ ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
 overrides:
-  "hono@4": "4.13.23"
-  "dompurify@3": "3.5.1"
+  "dompurify": "3.5.1"
+  "postcss-selector-parser": "^7.1.6"
+  "source-map-js": "^1.2.2"
+  "proxy-addr": "^2.0.8"
+  "@modelcontextprotocol/sdk": "^1.32.1"
+  "hono": "4.13.23"
+  "fflate": "^0.8.3"
+  "js-yaml": "^4.3.2"
+  "fast-uri": "^3.1.8"
+  "baseline-browser-mapping": "^2.11.26"
